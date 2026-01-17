@@ -28,11 +28,11 @@
   "devDependencies": {
     "@npmcli/map-workspaces": "5.0.3",
     "@playwright/test": "1.57.0",
-    "@types/node": "24.10.1",
-    "baseline-browser-mapping": "^2.9.3",
+    "@types/node": "25.0.9",
+    "baseline-browser-mapping": "^2.9.15",
     "create-vite": "8.2.0",
-    "electron": "39.2.6",
-    "electron-builder": "26.0.12",
+    "electron": "40.0.0",
+    "electron-builder": "26.4.0",
     "glob": "13.0.0",
     "playwright": "^1.55.0"
   },
